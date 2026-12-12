@@ -1,0 +1,1 @@
+docker run -d --name gitlab --restart always --hostname 172.21.223.67 -e GITLAB_OMNIBUS_CONFIG="external_url 'http://172.21.223.67'" -p 80:80 -p 443:443 -p 2222:22 -p 5050:5050 -v $GITLAB_HOME/config:/etc/gitlab -v $GITLAB_HOME/logs:/var/log/gitlab -v $GITLAB_HOME/data:/var/opt/gitlab --shm-size 256m alishakhannnnnnnnn03/gitlab-ee-ultimate-dec11:t1
